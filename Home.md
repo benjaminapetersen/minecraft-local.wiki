@@ -1,0 +1,12 @@
+# minecraft-local wiki
+
+## Worlds
+- Multiplayer Mesa
+ - Starts in a Mesa, all kinds of neat things
+ - seed: 
+ - Quickly found 3 desert temples, 6 villages, ocean temples, mineshafts, etc
+- Multiplayer Bland (the original world)
+ - Starts right on the edge of a village, this was convenient.
+ - beyond the village, we found the world very bland and sparse, however
+
+## 
