@@ -1,7 +1,7 @@
 # minecraft-local wiki
 
 ## Worlds
-- Multiplayer Mesa
+- Multiplayer Mesa [[Multiplayer Mesa]]
  - Starts in a Mesa, all kinds of neat things
  - seed: 
  - Quickly found 3 desert temples, 6 villages, ocean temples, mineshafts, etc
