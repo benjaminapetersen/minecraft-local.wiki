@@ -9,4 +9,5 @@
  - Starts right on the edge of a village, this was convenient.
  - beyond the village, we found the world very bland and sparse, however
 
-## 
+## Management
+- use the [[Amazon Stuff]] as a reference
